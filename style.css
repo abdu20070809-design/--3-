@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #181a20;
+  color: #ffffff;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #22252e;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.subtitle {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.clock {
+  color: #4ade80;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  background-color: #2b2f3a;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.notification {
+  display: none;
+  background-color: #1f3a2e;
+  color: #4ade80;
+  border: 1px solid #4ade80;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+h3, h4 {
+  margin-bottom: 10px;
+}
+
+.input-group, .controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #3f4454;
+  background-color: #2b2f3a;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+input {
+  flex: 1;
+}
+
+.status {
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-left: 8px;
+}
+
+.excellent {
+  background-color: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+}
+
+.pass {
+  background-color: rgba(250, 204, 21, 0.2);
+  color: #facc15;
+}
+
+.fail {
+  background-color: rgba(248, 113, 113, 0.2);
+  color: #f87171;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4ade80;
+  color: #111827;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #22c55e;
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2b2f3a;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: #ffffff;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
+
+
